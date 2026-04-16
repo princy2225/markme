@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MarkMe - AI Attendance</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Inter', sans-serif;
+    background: radial-gradient(circle at 20% 20%, #f1f5f2, #ffffff);
+}
+
+/* Glass */
+.glass {
+    background: rgba(255,255,255,0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Hover */
+.hover-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Scan animation */
+.scan-line {
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background: #22c55e;
+    animation: scan 2s infinite;
+}
+@keyframes scan {
+    0% { top: 0; }
+    100% { top: 100%; }
+}
+
+/* Button */
+.btn-main {
+    background: linear-gradient(135deg,#22c55e,#16a34a);
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+</style>
+
+</head>
+
+<body class="text-gray-800 ">
+
+<!-- NAVBAR -->
+<!-- NAVBAR -->
+<nav class="flex justify-between items-center px-6 md:px-20 py-5 relative">
+
+    <!-- Logo -->
+    <img src="image/logo.png" class="h-10">
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex gap-8">
+        <a href="#features" class="hover:text-green-600">Features</a>
+        <a href="#technology" class="hover:text-green-600">Technology</a>
+        <a href="#security" class="hover:text-green-600">Security</a>
+        <a href="#dashboard" class="hover:text-green-600">Dashboard</a>
+    </div>
+
+    <!-- Right Buttons -->
+    <div class="hidden md:flex gap-3">
+        <a href="#login" class="hover:text-green-600 mt-2">Login</a>
+        <a href="#dashboard" class="btn-main px-4 py-2 rounded text-white hover:scale-105">Get Started</a>
+    </div>
+
+    <!-- Mobile Toggle Button -->
+    <button id="menu-btn" class="md:hidden text-3xl">
+        ☰
+    </button>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu"
+        class="hidden absolute top-20 left-0 w-full bg-white shadow-lg flex flex-col items-center gap-6 py-6 md:hidden z-50">
+
+        <a href="#features" class="hover:text-green-600">Features</a>
+        <a href="#technology" class="hover:text-green-600">Technology</a>
+        <a href="#security" class="hover:text-green-600">Security</a>
+        <a href="#dashboard" class="hover:text-green-600">Dashboard</a>
+
+        <a href="#login" class="text-green-600 font-semibold">Login</a>
+        <a href="#dashboard" class="btn-main px-6 py-2 rounded text-white">Get Started</a>
+    </div>
+
+</nav>
+
+<!-- HERO -->
+<section class="flex flex-col md:flex-row items-center justify-between px-6 md:px-20 py-16">
+
+<div class="max-w-xl">
+    <h1 class="text-5xl font-extrabold mb-6" style="color: #403941;">
+        AI Smart <span class="text-green-500">Attendance</span>
+    </h1>
+
+    <p class="text-gray-600 mb-6">
+        Face recognition based automatic attendance system with zero proxy.
+    </p>
+
+    <div class="flex gap-4">
+        <a href="#dashboard" class="btn-main px-6 py-3 rounded text-white">Launch Dashboard</a>
+        <a href="#login" class="border px-6 py-3 rounded">Login</a>
+    </div>
+</div>
+
+<div class="relative w-full max-w-[350px] h-[300px] md:h-[350px] glass rounded-xl overflow-hidden mt-10 md:mt-0">
+    <img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39" class="w-full h-full object-cover">
+    <div class="scan-line"></div>
+</div>
+
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="px-6 md:px-20 py-16 text-center">
+<h2 class="text-3xl font-bold mb-10">Features</h2>
+
+<div class="grid md:grid-cols-3 gap-6">
+
+<div class="glass p-6 rounded-xl hover-card">
+<h4 class="font-bold mb-2">Face Recognition</h4>
+<p>Auto attendance using AI face scan</p>
+</div>
+
+<div class="glass p-6 rounded-xl hover-card">
+<h4 class="font-bold mb-2">No Proxy</h4>
+<p>Manual attendance removed</p>
+</div>
+
+<div class="glass p-6 rounded-xl hover-card">
+<h4 class="font-bold mb-2">Parent Alerts</h4>
+<p>Instant notifications</p>
+</div>
+
+</div>
+</section>
+
+<!-- TECHNOLOGY -->
+<section id="technology" class="px-6 md:px-20 py-20 text-center">
+
+<h2 class="text-4xl font-bold mb-4">Technology Stack</h2>
+<p class="text-gray-600 mb-12 max-w-2xl mx-auto">
+Built with cutting-edge AI and modern web technologies to ensure high performance, scalability, and accuracy.
+</p>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="glass p-6 rounded-xl hover-card">
+<h4 class="font-bold text-lg mb-2 text-green-600">AI Face Recognition</h4>
+<p class="text-gray-600 text-sm">
+Advanced facial recognition using deep learning algorithms for real-time identity verification.
+</p>
+</div>
+
+<div class="glass p-6 rounded-xl hover-card">
+<h4 class="font-bold text-lg mb-2 text-green-600">OpenCV + Python</h4>
+<p class="text-gray-600 text-sm">
+Robust computer vision powered by OpenCV with Python backend for high accuracy detection.
+</p>
+</div>
+
+<div class="glass p-6 rounded-xl hover-card">
+<h4 class="font-bold text-lg mb-2 text-green-600">Cloud Integration</h4>
+<p class="text-gray-600 text-sm">
+Secure cloud storage for attendance data with real-time synchronization.
+</p>
+</div>
+
+<div class="glass p-6 rounded-xl hover-card">
+<h4 class="font-bold text-lg mb-2 text-green-600">Real-time Dashboard</h4>
+<p class="text-gray-600 text-sm">
+Live attendance tracking with dynamic analytics and instant updates.
+</p>
+</div>
+
+<div class="glass p-6 rounded-xl hover-card">
+<h4 class="font-bold text-lg mb-2 text-green-600">API Integration</h4>
+<p class="text-gray-600 text-sm">
+Seamless integration with SMS, Email, and third-party systems.
+</p>
+</div>
+
+<div class="glass p-6 rounded-xl hover-card">
+<h4 class="font-bold text-lg mb-2 text-green-600">Scalable Architecture</h4>
+<p class="text-gray-600 text-sm">
+Designed to handle thousands of users efficiently without performance issues.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- SECURITY -->
+<section id="security" class="px-6 md:px-20 py-20 text-center bg-gray-20">
+
+<h2 class="text-4xl font-bold mb-4">Enterprise-Level Security</h2>
+
+<p class="text-gray-600 mb-12 max-w-2xl mx-auto">
+Your data is protected with industry-standard encryption and advanced biometric security protocols.
+</p>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="bg-white p-6 rounded-xl shadow hover-card">
+<h4 class="font-bold text-lg mb-2 text-green-600">Biometric Encryption</h4>
+<p class="text-gray-600 text-sm">
+All facial data is encrypted and stored securely using advanced hashing techniques.
+</p>
+</div>
+
+<div class="bg-white p-6 rounded-xl shadow hover-card">
+<h4 class="font-bold text-lg mb-2 text-green-600">Anti-Proxy System</h4>
+<p class="text-gray-600 text-sm">
+AI ensures only real-time presence is recorded, eliminating proxy attendance.
+</p>
+</div>
+
+<div class="bg-white p-6 rounded-xl shadow hover-card">
+<h4 class="font-bold text-lg mb-2 text-green-600">Secure Access Control</h4>
+<p class="text-gray-600 text-sm">
+Role-based login system ensures only authorized users can access data.
+</p>
+</div>
+
+<div class="bg-white p-6 rounded-xl shadow hover-card">
+<h4 class="font-bold text-lg mb-2 text-green-600">Data Privacy</h4>
+<p class="text-gray-600 text-sm">
+Strict compliance with privacy standards and secure data handling policies.
+</p>
+</div>
+
+<div class="bg-white p-6 rounded-xl shadow hover-card">
+<h4 class="font-bold text-lg mb-2 text-green-600">Cloud Backup</h4>
+<p class="text-gray-600 text-sm">
+Automatic backups to prevent data loss and ensure reliability.
+</p>
+</div>
+
+<div class="bg-white p-6 rounded-xl shadow hover-card">
+<h4 class="font-bold text-lg mb-2 text-green-600">24/7 Monitoring</h4>
+<p class="text-gray-600 text-sm">
+Continuous system monitoring to detect and prevent threats instantly.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- LOGIN -->
+<section id="login" class="flex justify-center py-20 px-4">
+
+<!-- Main Container -->
+<div class="w-full max-w-5xl bg-green-100/30 backdrop-blur-xl rounded-3xl shadow-2xl overflow-hidden grid md:grid-cols-2 fade-in">
+
+    <!-- Left Side (Branding) -->
+    <div class="hidden md:flex flex-col justify-center items-center text-gray-600 p-10">
+        <h1 class="text-5xl font-bold mb-4">Welcome Back</h1>
+        <p class="text-lg opacity-80 text-center">
+            Login to continue your journey with our smart platform.
+        </p>
+    </div>
+
+    <!-- Right Side (Login Form) -->
+    <div class="bg-white p-10 md:p-14">
+        <h2 class="text-3xl font-semibold mb-6 text-gray-800">Login</h2>
+
+        <form class="space-y-6">
+
+            <!-- Email -->
+            <div>
+                <label class="text-gray-600 text-sm">Email</label>
+                <input type="email" placeholder="Enter your email"
+                    class="input-field w-full mt-2 p-3 border rounded-lg outline-none transition duration-300">
+            </div>
+
+            <!-- Password -->
+            <div>
+                <label class="text-gray-600 text-sm">Password</label>
+                <input type="password" placeholder="Enter your password"
+                    class="input-field w-full mt-2 p-3 border rounded-lg outline-none transition duration-300">
+            </div>
+
+            <!-- Remember -->
+            <div class="flex justify-between items-center text-sm">
+                <label class="flex items-center gap-2">
+                    <input type="checkbox"> Remember me
+                </label>
+                <a href="#" class="text-indigo-600 hover:underline">Forgot?</a>
+            </div>
+
+            <!-- Button -->
+            <button class="btn-hover w-full bg-indigo-600 text-white p-3 rounded-lg font-semibold">
+                Login
+            </button>
+
+        </form>
+
+        <!-- Divider -->
+        <div class="my-6 flex items-center">
+            <hr class="flex-grow border-gray-300">
+            <span class="mx-3 text-gray-400 text-sm">OR</span>
+            <hr class="flex-grow border-gray-300">
+        </div>
+
+        <!-- Social Login -->
+        <div class="flex gap-4">
+            <button class="w-full border p-3 rounded-lg hover:bg-gray-100 transition">
+                Google
+            </button>
+            <button class="w-full border p-3 rounded-lg hover:bg-gray-100 transition">
+                Facebook
+            </button>
+        </div>
+
+        <!-- Signup -->
+        <p class="text-sm text-gray-600 mt-6 text-center">
+            Don’t have an account?
+            <a href="#" class="text-indigo-600 font-medium hover:underline">Sign Up</a>
+        </p>
+    </div>
+
+</div>
+</section>
+
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="px-6 md:px-20 py-16">
+
+<h2 class="text-3xl font-bold mb-6">Dashboard</h2>
+
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+
+<div class="glass p-4 rounded">Total Students: <b>120</b></div>
+<div class="glass p-4 rounded">Present: <b>95</b></div>
+<div class="glass p-4 rounded">Absent: <b>25</b></div>
+<div class="glass p-4 rounded">Attendance: <b>79%</b></div>
+
+</div>
+
+<!-- FACE DETECTION -->
+<div class="mt-10 glass p-6 rounded-xl">
+
+<h3 class="text-xl font-bold mb-4">Face Detection</h3>
+
+<div class="h-64 bg-gray-200 rounded relative overflow-hidden flex items-center justify-center">
+<div class="scan-line"></div>
+<span>Camera Preview</span>
+</div>
+
+<button class="mt-4 btn-main text-white px-4 py-2 rounded hover:scale-105">
+Start Scan
+</button>
+
+<p class="mt-3 text-green-600">Detecting face...</p>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-gray-400 px-6 md:px-20 py-16">
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-10">
+
+<!-- BRAND -->
+<div>
+<h3 class="text-white text-xl font-bold mb-3">MarkMe</h3>
+<p class="text-sm">
+AI-powered smart attendance system designed for modern institutions and enterprises.
+</p>
+</div>
+
+<!-- PRODUCT -->
+<div>
+<h4 class="text-white font-semibold mb-3">Product</h4>
+<ul class="space-y-2 text-sm">
+<li class="hover:text-gray-200 transition">Face Recognition</li>
+<li class="hover:text-gray-200 transition">Attendance Tracking</li>
+<li class="hover:text-gray-200 transition">Analytics Dashboard</li>
+<li class="hover:text-gray-200 transition">Notifications</li>
+</ul>
+</div>
+
+<!-- COMPANY -->
+<div>
+<h4 class="text-white font-semibold mb-3">Company</h4>
+<ul class="space-y-2 text-sm">
+<li class="hover:text-gray-200 transition">About</li>
+<li class="hover:text-gray-200 transition">Careers</li>
+<li class="hover:text-gray-200 transition">Privacy Policy</li>
+<li class="hover:text-gray-200 transition">Terms</li>
+</ul>
+</div>
+
+<!-- CONTACT -->
+<div>
+<h4 class="text-white font-semibold mb-3">Contact</h4>
+<ul class="space-y-2 text-sm">
+<li class="hover:text-gray-200 transition">Email: markmeaigen@gmail.com</li>
+<li class="hover:text-gray-200 transition">Location: India</li>
+</ul>
+</div>
+
+</div>
+
+<!-- BOTTOM -->
+<div class="border-t border-gray-700 mt-10 pt-6 text-center text-sm">
+© 2026 MarkMe. All rights reserved. | Powered by AI 🚀
+</div>
+
+</footer>
+
+<!-- toggle menu -->
+<script>
+const menuBtn = document.getElementById('menu-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+
+menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+});
+</script>
+</body>
+</html>

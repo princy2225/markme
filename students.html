@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Students</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="app.js"></script>
+</head>
+
+<body class="bg-gray-900 text-white  font-sans">
+
+<div class="w-64 bg-gray-800 p-5 h-screen fixed">
+<h2 class="text-xl font-bold mb-10">MarkMe Admin</h2>
+
+<ul class="space-y-4">
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="students.html">Students</a></li>
+<li><a href="attendance.html">Attendance</a></li>
+<li><a href="reports.html">Reports</a></li>
+<li><button onclick="logout()" class="text-red-400 mt-10">Logout</button></li>
+</ul>
+</div>
+
+<div class="ml-64 p-8">
+
+<<h1 class="text-3xl font-bold mb-6">Student Management</h1>
+
+<div class="bg-gray-800 p-6 rounded-xl shadow">
+
+<div class="flex justify-between mb-4">
+<input class="p-2 rounded bg-gray-700" placeholder="Search student...">
+<button class="bg-green-500 px-4 py-2 rounded">+ Add Student</button>
+</div>
+
+<table class="w-full text-sm">
+
+<tr class="border-b border-gray-700 text-gray-400">
+<th class="p-3">ID</th>
+<th>Name</th>
+<th>Class</th>
+<th>Status</th>
+</tr>
+
+<tr class="hover:bg-gray-700">
+<td class="p-3">STU001</td>
+<td>John Doe</td>
+<td>BCA</td>
+<td class="text-green-400">Active</td>
+</tr>
+
+<tr class="hover:bg-gray-700">
+<td class="p-3">STU002</td>
+<td>Rahul Shah</td>
+<td>BBA</td>
+<td class="text-yellow-400">Inactive</td>
+</tr>
+
+</table>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Reports</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="app.js"></script>
+</head>
+
+<body class="bg-gray-900 text-white  font-sans">
+
+<div class="w-64 bg-gray-800 p-5 h-screen fixed">
+<h2 class="text-xl font-bold mb-10">MarkMe Admin</h2>
+
+<ul class="space-y-4">
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="students.html">Students</a></li>
+<li><a href="attendance.html">Attendance</a></li>
+<li><a href="reports.html">Reports</a></li>
+<li><button onclick="logout()" class="text-red-400 mt-10">Logout</button></li>
+</ul>
+</div>
+
+<div class="ml-64 p-8">
+
+<h1 class="text-3xl font-bold mb-6">Reports & Analytics</h1>
+
+<div class="grid grid-cols-2 gap-6">
+
+<div class="bg-gray-800 p-6 rounded-xl shadow">
+<h2 class="text-lg mb-2">Monthly Attendance</h2>
+<p class="text-gray-400 text-sm">Graph placeholder</p>
+</div>
+
+<div class="bg-gray-800 p-6 rounded-xl shadow">
+<h2 class="text-lg mb-2">Performance</h2>
+<p class="text-gray-400 text-sm">Analytics summary</p>
+</div>
+
+</div>
+
+<button class="bg-blue-500 mt-6 px-4 py-2 rounded">Export CSV</button>
+</body>
+</html>
